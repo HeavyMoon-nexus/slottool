@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>true</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>slottool</AssemblyName>
+    <RootNamespace>SlotTool</RootNamespace>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Synthesis には依存しない。Mutagen コアのみ。 -->
+    <PackageReference Include="Mutagen.Bethesda.Skyrim" Version="0.52" />
+  </ItemGroup>
+</Project>
